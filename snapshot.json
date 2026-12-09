@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-03",
-  "updatedAt": "2026-12-03T03:20:19.529Z",
-  "exportedAt": "2026-12-03T03:23:57.147Z",
+  "dataAsOf": "2026-12-09",
+  "updatedAt": "2026-12-09T17:32:56.255Z",
+  "exportedAt": "2026-12-09T17:39:19.249Z",
   "districtCode": "IA-02",
   "data": {
     "DISTRICT": {
@@ -179,7 +179,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-07-09",
-        "lastVerified": "2026-12-03",
+        "lastVerified": "2026-12-09",
         "confidence": "unconfirmed"
       },
       "src-ia-legis-redistricting": {
@@ -228,7 +228,7 @@
         "sourceType": "official-county",
         "hierarchyLevel": 2,
         "dateAccessed": "2026-07-09",
-        "lastVerified": "2026-12-03",
+        "lastVerified": "2026-12-09",
         "confidence": "unconfirmed",
         "notes": "Summarizes the 2021 elimination of the postmark grace period; also describes drop-box siting rule."
       },
@@ -1415,17 +1415,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-03-ia02-auto",
-      "startedAt": "2026-12-03T03:20:17.068Z",
-      "completedAt": "2026-12-03T03:20:19.529Z",
+      "id": "run-2026-12-09-ia02-auto",
+      "startedAt": "2026-12-09T17:32:52.457Z",
+      "completedAt": "2026-12-09T17:32:56.255Z",
       "triggerType": "scheduled",
       "sourcesChecked": 11,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-03 for IA-02. Sources checked: 11. LLM verifications: 10. 2 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-09 for IA-02. Sources checked: 11. LLM verifications: 10. 2 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-10T03:20:19.529Z",
+    "NEXT_REFRESH_AT": "2026-12-16T17:32:56.255Z",
     "WEEKLY_REPORT": {
       "id": "wr-ia02-2026-w28",
       "periodStart": "2026-07-09",
